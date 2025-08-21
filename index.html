@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Knot Story</title>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ffccd5;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: #6a1b4d;
+    }
+
+    nav {
+      background: #6a1b4d;
+      padding: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      color: #ffd6e0;
+    }
+
+    
+    .hero {
+       background:url("https://images.pexels.com/photos/2959192/pexels-photo-2959192.jpeg") no-repeat center center/cover;
+
+       color: white;
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+
+    section {
+      padding: 50px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #6a1b4d;
+      margin-bottom: 20px;
+    }
+
+    .services {
+      
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .service {
+      background: #ffe5ec;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      width: 250px;
+    }
+
+    
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #ffe5ec;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    form button {
+      background: #6a1b4d;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background: #a83279;
+    }
+
+    footer {
+      background: #6a1b4d;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    .logo{
+        width: 200px;
+        height: auto;
+        display: block;
+        margin: 0 auto 10px;
+    }
+    .weddingplannertools{
+       display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      background: #ffe5ec;
+      padding: 50px;
+      margin: 50px;
+      border-radius: 10px;
+      width: 250px;
+      height: 300px;
+      margin-right: 50px;
+    }
+    
+    .weddingplannertool{
+     display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      background: #ffe5ec;
+      width: 100%;
+      padding: 50px;
+      margin: 50px;
+      margin-right: 50px;
+      border-radius: 10px;
+      width:250px;
+    }
+  
+
+     </style>
+</head>
+<body>
+  <header>
+    <img src="Untitled design.png" alt="the knot story logo" class="logo" >
+    
+    <h1>The Knot Story</h1>
+    <p>Your Vows,Our Wows</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#wedding plannar tools">Wedding plannar tools</a></li>
+      <li><a href="#contact">Contact</a></li>
+    
+      
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h2>Making Your Wedding Unforgettable 💍</h2>
+  </section>
+
+  <section id="about" style="background-color: #a83279;">
+    <h2>About Us</h2>
+    <p>At <b>The Knot Story</b>, we specialize in planning weddings that reflect your unique love story. From decoration to catering, we take care of everything!</p>
+
+  </section>
+<h1 style="text-align: center; ">Our comprehensive Services</h1>
+  <section id="services" >
+    
+    <div class="services">
+      <div class="service">
+        <h3>Venue Decoration</h3>
+        <p>Beautiful themes and designs to make your big day special.</p>
+         <button onclick="getInputValue() " style="background-color: purple; padding: 10px 10px;margin: 10px;" >Learn More</button>
+         <style>
+          button{
+            color: #ccc;
+            
+          }
+         </style>
+      </div>
+      <div class="service">
+        <h3>Catering</h3>
+        <p>Delicious food menus customized for your guests.</p>
+        <button onclick="getInputValue() " style="background-color: purple; padding: 10px 10px;margin: 10px;">Learn More</button>
+         <style>
+          button{
+            color: #ccc;
+            
+          }
+          </style>
+      </div>
+      <div class="service">
+        <h3>Photography</h3>
+        <p>Capture every magical moment with our photography experts.</p>
+        <button onclick="getInputValue() " style="background-color: purple;padding: 10px 10px ;margin: 10px;">Learn More</button>
+         <style>
+          button{
+            color: #ccc;
+            
+          }
+          </style>
+      </div>
+    </div>
+  </section>
+      <h1 style="text-align: center;">WEDDING PLANNAR TOOLS</h1>
+  <section id="Weddingplannertools"style="display: flex;  ">
+    <div class="weddingplannertools">
+       <h1>GUEST LIST</h1>
+        <P>track your guest list and RSVPs</P>
+        </div>
+     
+    <div class="weddingplannertool">
+      <h1>BUDGET</h1>  
+      <P>Track your wedding budget</P>
+      
+    </div>
+    <div class="weddingplannertool">
+      <h1>VENDORS</h1>
+      <P>Find and book vendors</P>
+    </div>
+    <div class="weddingplannertool">
+    <h1 >REGISTRY</h1>
+    <P>Create your gift registry</P>
+    </div>
+
+  </section>
+
+  </section>
+  
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 The Knot Story | Designed with ❤</p>
+  </footer>
+
+  <script>
+     document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Thank you for contacting The Knot Story! We will get back to you soon.");
+    });
+  </script>
+</body>
+</html>
